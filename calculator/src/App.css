@@ -1,0 +1,47 @@
+
+body {
+  margin: 0;           
+  padding: 0;          
+  height: 100vh;       
+  transition: background-color 0.3s;
+}
+
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+  width: 100vw;                 
+  box-sizing: border-box;    
+}
+
+.lit{
+  color: white;
+}
+ .dit{
+  color: black;
+ }
+
+ .ltb {
+  background-color: white;
+  color: black;  
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btb {
+  background-color: black;
+  color: white;   
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+h1{
+  margin-bottom: 60px; 
+}
